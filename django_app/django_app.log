@@ -225,3 +225,89 @@ django.db.utils.OperationalError: no such table: detector_analysisresult
 2026-02-24 16:47:36,420 [INFO] detector.views: Analysis saved: ID=16, result=Authentic, score=0.0057
 2026-02-24 16:47:49,262 [INFO] detector.views: Analysis saved: ID=17, result=Authentic, score=0.0043
 2026-02-24 16:48:46,822 [INFO] detector.views: Analysis saved: ID=18, result=Authentic, score=0.0076
+2026-02-24 18:29:10,284 [INFO] detector.views: Analysis saved: ID=19, result=Authentic, score=0.0076
+2026-02-24 18:31:51,100 [INFO] detector.views: Analysis saved: ID=20, result=Tampered, score=0.9721
+2026-02-24 18:32:20,189 [INFO] detector.views: Analysis saved: ID=21, result=Tampered, score=0.7805
+2026-02-24 20:28:28,713 [INFO] detector.views: Analysis saved: ID=22, result=Authentic, score=0.0266
+2026-02-26 10:57:10,757 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-02-26 10:57:49,926 [WARNING] django.request: Not Found: /favicon.ico
+2026-02-26 10:58:32,505 [INFO] core.ensemble: Ensemble running on device: cpu
+2026-02-26 10:58:56,221 [INFO] core.ensemble: SVM model loaded.
+2026-02-26 10:58:56,674 [INFO] core.ensemble: CNN model loaded.
+2026-02-26 10:58:56,686 [INFO] detector.views: Ensemble predictor initialized.
+2026-02-26 10:58:58,109 [INFO] detector.views: Analysis saved: ID=23, result=Tampered, score=0.8899
+2026-02-26 11:17:43,808 [INFO] detector.views: Analysis saved: ID=24, result=Tampered, score=0.8899
+2026-02-27 12:03:48,682 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-02-27 12:04:00,423 [WARNING] django.request: Not Found: /favicon.ico
+2026-04-01 09:56:08,076 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-04-01 09:56:17,906 [WARNING] django.request: Not Found: /favicon.ico
+2026-04-01 09:56:43,295 [INFO] core.ensemble: Ensemble running on device: cpu
+2026-04-01 09:57:01,659 [INFO] core.ensemble: SVM model loaded.
+2026-04-01 09:57:01,985 [INFO] core.ensemble: CNN model loaded.
+2026-04-01 09:57:01,986 [INFO] detector.views: Ensemble predictor initialized.
+2026-04-01 09:57:02,334 [INFO] detector.views: Analysis saved: ID=25, result=Tampered, score=0.9569
+2026-04-01 11:22:23,157 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-04-01 11:22:45,836 [INFO] core.ensemble: Ensemble running on device: cpu
+2026-04-01 11:23:03,410 [INFO] core.ensemble: SVM model loaded.
+2026-04-01 11:23:03,851 [INFO] core.ensemble: CNN model loaded.
+2026-04-01 11:23:03,853 [INFO] detector.views: Ensemble predictor initialized.
+2026-04-01 11:23:04,666 [INFO] detector.views: Analysis saved: ID=26, result=Tampered, score=0.8899
+2026-04-01 11:27:05,277 [INFO] detector.views: Analysis saved: ID=27, result=Authentic, score=0.0244
+2026-04-01 11:27:24,586 [INFO] detector.views: Analysis saved: ID=28, result=Authentic, score=0.002
+2026-04-01 11:31:02,843 [INFO] detector.views: Analysis saved: ID=29, result=Authentic, score=0.3709
+2026-04-05 23:10:24,657 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-04-05 23:10:28,846 [WARNING] django.request: Not Found: /favicon.ico
+2026-04-05 23:10:55,322 [INFO] core.ensemble: Ensemble running on device: cpu
+2026-04-05 23:11:14,858 [INFO] core.ensemble: SVM model loaded.
+2026-04-05 23:11:15,068 [INFO] core.ensemble: CNN model loaded.
+2026-04-05 23:11:15,076 [INFO] detector.views: Ensemble predictor initialized.
+2026-04-05 23:11:15,312 [INFO] detector.views: Analysis saved: ID=30, result=Authentic, score=0.0077
+2026-04-05 23:11:28,480 [INFO] detector.views: Analysis saved: ID=31, result=Authentic, score=0.0043
+2026-04-05 23:11:35,860 [INFO] detector.views: Analysis saved: ID=32, result=Authentic, score=0.0068
+2026-04-05 23:11:42,752 [INFO] detector.views: Analysis saved: ID=33, result=Tampered, score=0.6999
+2026-04-05 23:11:52,719 [INFO] detector.views: Analysis saved: ID=34, result=Authentic, score=0.007
+2026-04-05 23:12:03,179 [INFO] detector.views: Analysis saved: ID=35, result=Authentic, score=0.0061
+2026-04-05 23:12:58,023 [INFO] detector.views: Analysis saved: ID=36, result=Tampered, score=0.8899
+2026-04-08 22:18:04,352 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-04-08 22:18:16,633 [WARNING] django.request: Not Found: /favicon.ico
+2026-04-08 22:18:55,070 [INFO] core.ensemble: Ensemble running on device: cpu
+2026-04-08 22:19:14,500 [INFO] core.ensemble: SVM model loaded.
+2026-04-08 22:19:14,807 [INFO] core.ensemble: CNN model loaded.
+2026-04-08 22:19:14,809 [INFO] detector.views: Ensemble predictor initialized.
+2026-04-08 22:19:15,543 [INFO] detector.views: Analysis saved: ID=37, result=Tampered, score=0.9683
+2026-04-08 22:19:27,793 [INFO] detector.views: Analysis saved: ID=38, result=Tampered, score=0.9569
+2026-04-08 22:19:38,772 [INFO] detector.views: Analysis saved: ID=39, result=Tampered, score=0.9951
+2026-04-09 09:19:13,041 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-04-09 09:19:18,551 [WARNING] django.request: Not Found: /favicon.ico
+2026-04-09 11:45:08,178 [WARNING] django.request: Not Found: /favicon.ico
+2026-04-09 11:45:44,422 [INFO] core.ensemble: Ensemble running on device: cpu
+2026-04-09 11:46:03,951 [INFO] core.ensemble: SVM model loaded.
+2026-04-09 11:46:04,218 [INFO] core.ensemble: CNN model loaded.
+2026-04-09 11:46:04,219 [INFO] detector.views: Ensemble predictor initialized.
+2026-04-09 11:46:04,657 [INFO] detector.views: Analysis saved: ID=40, result=Tampered, score=0.8899
+2026-04-09 11:46:57,783 [INFO] detector.views: Analysis saved: ID=41, result=Tampered, score=0.9569
+2026-08-14 12:16:33,192 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-08-14 12:16:39,068 [WARNING] django.request: Not Found: /favicon.ico
+2026-08-14 12:17:07,423 [INFO] core.ensemble: Ensemble running on device: cpu
+2026-08-14 12:17:27,009 [INFO] core.ensemble: SVM model loaded.
+2026-08-14 12:17:27,387 [INFO] core.ensemble: CNN model loaded.
+2026-08-14 12:17:27,388 [INFO] detector.views: Ensemble predictor initialized.
+2026-08-14 12:17:29,535 [INFO] detector.views: Analysis saved: ID=42, result=Authentic, score=0.0432
+2026-08-14 12:17:58,175 [INFO] detector.views: Analysis saved: ID=43, result=Authentic, score=0.004
+2026-08-14 12:18:07,263 [INFO] detector.views: Analysis saved: ID=44, result=Authentic, score=0.0043
+2026-08-14 12:18:19,106 [INFO] detector.views: Analysis saved: ID=45, result=Authentic, score=0.0497
+2026-08-14 12:18:33,110 [INFO] detector.views: Analysis saved: ID=46, result=Tampered, score=0.7781
+2026-08-14 12:18:43,543 [INFO] detector.views: Analysis saved: ID=47, result=Tampered, score=0.7919
+2026-08-14 12:18:52,855 [INFO] detector.views: Analysis saved: ID=48, result=Tampered, score=1.0
+2026-08-14 12:19:11,408 [INFO] detector.views: Analysis saved: ID=49, result=Tampered, score=0.7679
+2026-08-14 12:19:22,532 [INFO] detector.views: Analysis saved: ID=50, result=Tampered, score=0.9968
+2026-08-14 12:19:34,601 [INFO] detector.views: Analysis saved: ID=51, result=Tampered, score=0.9919
+2026-08-14 12:19:49,938 [INFO] detector.views: Analysis saved: ID=52, result=Authentic, score=0.0034
+2026-08-14 12:39:03,324 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-08-14 12:39:25,958 [WARNING] django.request: Not Found: /favicon.ico
+2026-08-14 12:43:04,978 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-08-14 12:43:58,632 [INFO] core.ensemble: Ensemble running on device: cpu
+2026-08-14 12:44:20,697 [INFO] core.ensemble: SVM model loaded.
+2026-08-14 12:44:22,280 [INFO] core.ensemble: CNN model loaded.
+2026-08-14 12:44:22,282 [INFO] detector.views: Ensemble predictor initialized.
+2026-08-14 12:44:23,650 [INFO] detector.views: Analysis saved: ID=53, result=Tampered, score=0.7945
